@@ -1,0 +1,913 @@
+{
+    "source": "Curated animal collection; model labels from ImageNet-1k",
+    "target_total": 151,
+    "model": "google/vit-base-patch16-224",
+    "categories": [
+        {
+            "name": "African elephant",
+            "scientific_name": "Loxodonta africana",
+            "model_label": "African elephant, Loxodonta africana",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Asian elephant",
+            "scientific_name": "Elephas maximus",
+            "model_label": "Indian elephant, Elephas maximus",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Lion",
+            "scientific_name": "Panthera leo",
+            "model_label": "lion, king of beasts, Panthera leo",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Tiger",
+            "scientific_name": "Panthera tigris",
+            "model_label": "tiger, Panthera tigris",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Leopard",
+            "scientific_name": "Panthera pardus",
+            "model_label": "leopard, Panthera pardus",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Snow leopard",
+            "scientific_name": "Panthera uncia",
+            "model_label": "snow leopard, ounce, Panthera uncia",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Cheetah",
+            "scientific_name": "Acinonyx jubatus",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Jaguar",
+            "scientific_name": "Panthera onca",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Cougar",
+            "scientific_name": "Puma concolor",
+            "model_label": "cougar, puma, catamount, mountain lion, painter, panther, Felis concolor",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Red fox",
+            "scientific_name": "Vulpes vulpes",
+            "model_label": "red fox, Vulpes vulpes",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Arctic fox",
+            "scientific_name": "Vulpes lagopus",
+            "model_label": "Arctic fox, white fox, Alopex lagopus",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Gray wolf",
+            "scientific_name": "Canis lupus",
+            "model_label": "timber wolf, grey wolf, gray wolf, Canis lupus",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Coyote",
+            "scientific_name": "Canis latrans",
+            "model_label": "coyote, prairie wolf, brush wolf, Canis latrans",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "African wild dog",
+            "scientific_name": "Lycaon pictus",
+            "model_label": "African hunting dog, hyena dog, Cape hunting dog, Lycaon pictus",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Brown bear",
+            "scientific_name": "Ursus arctos",
+            "model_label": "brown bear, bruin, Ursus arctos",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "American black bear",
+            "scientific_name": "Ursus americanus",
+            "model_label": "American black bear, black bear, Ursus americanus, Euarctos americanus",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Polar bear",
+            "scientific_name": "Ursus maritimus",
+            "model_label": "ice bear, polar bear, Ursus Maritimus, Thalarctos maritimus",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Giant panda",
+            "scientific_name": "Ailuropoda melanoleuca",
+            "model_label": "giant panda, panda, panda bear, coon bear, Ailuropoda melanoleuca",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Red panda",
+            "scientific_name": "Ailurus fulgens",
+            "model_label": "lesser panda, red panda, panda, bear cat, cat bear, Ailurus fulgens",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Raccoon",
+            "scientific_name": "Procyon lotor",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Meerkat",
+            "scientific_name": "Suricata suricatta",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Sea otter",
+            "scientific_name": "Enhydra lutris",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "North American river otter",
+            "scientific_name": "Lontra canadensis",
+            "model_label": "otter",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Giant otter",
+            "scientific_name": "Pteronura brasiliensis",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Harbor seal",
+            "scientific_name": "Phoca vitulina",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "California sea lion",
+            "scientific_name": "Zalophus californianus",
+            "model_label": "sea lion",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Walrus",
+            "scientific_name": "Odobenus rosmarus",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Gray whale",
+            "scientific_name": "Eschrichtius robustus",
+            "model_label": "grey whale, gray whale, devilfish, Eschrichtius gibbosus, Eschrichtius robustus",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Blue whale",
+            "scientific_name": "Balaenoptera musculus",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Humpback whale",
+            "scientific_name": "Megaptera novaeangliae",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Killer whale",
+            "scientific_name": "Orcinus orca",
+            "model_label": "killer whale, killer, orca, grampus, sea wolf, Orcinus orca",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Narwhal",
+            "scientific_name": "Monodon monoceros",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Beluga whale",
+            "scientific_name": "Delphinapterus leucas",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Bottlenose dolphin",
+            "scientific_name": "Tursiops truncatus",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Sperm whale",
+            "scientific_name": "Physeter macrocephalus",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Giraffe",
+            "scientific_name": "Giraffa camelopardalis",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Plains zebra",
+            "scientific_name": "Equus quagga",
+            "model_label": "zebra",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Hippopotamus",
+            "scientific_name": "Hippopotamus amphibius",
+            "model_label": "hippopotamus, hippo, river horse, Hippopotamus amphibius",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "White rhinoceros",
+            "scientific_name": "Ceratotherium simum",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Bactrian camel",
+            "scientific_name": "Camelus bactrianus",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Dromedary camel",
+            "scientific_name": "Camelus dromedarius",
+            "model_label": "Arabian camel, dromedary, Camelus dromedarius",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Red kangaroo",
+            "scientific_name": "Osphranter rufus",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Agile wallaby",
+            "scientific_name": "Notamacropus agilis",
+            "model_label": "wallaby, brush kangaroo",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Koala",
+            "scientific_name": "Phascolarctos cinereus",
+            "model_label": "koala, koala bear, kangaroo bear, native bear, Phascolarctos cinereus",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Three-toed sloth",
+            "scientific_name": "Bradypus tridactylus",
+            "model_label": "three-toed sloth, ai, Bradypus tridactylus",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Platypus",
+            "scientific_name": "Ornithorhynchus anatinus",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Chimpanzee",
+            "scientific_name": "Pan troglodytes",
+            "model_label": "chimpanzee, chimp, Pan troglodytes",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Western gorilla",
+            "scientific_name": "Gorilla gorilla",
+            "model_label": "gorilla, Gorilla gorilla",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Bornean orangutan",
+            "scientific_name": "Pongo pygmaeus",
+            "model_label": "orangutan, orang, orangutang, Pongo pygmaeus",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Ring-tailed lemur",
+            "scientific_name": "Lemur catta",
+            "model_label": "Madagascar cat, ring-tailed lemur, Lemur catta",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Capybara",
+            "scientific_name": "Hydrochoerus hydrochaeris",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Red squirrel",
+            "scientific_name": "Sciurus vulgaris",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Fox squirrel",
+            "scientific_name": "Sciurus niger",
+            "model_label": "fox squirrel, eastern fox squirrel, Sciurus niger",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "European hedgehog",
+            "scientific_name": "Erinaceus europaeus",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Nine-banded armadillo",
+            "scientific_name": "Dasypus novemcinctus",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Bald eagle",
+            "scientific_name": "Haliaeetus leucocephalus",
+            "model_label": "bald eagle, American eagle, Haliaeetus leucocephalus",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Golden eagle",
+            "scientific_name": "Aquila chrysaetos",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Peregrine falcon",
+            "scientific_name": "Falco peregrinus",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Great horned owl",
+            "scientific_name": "Bubo virginianus",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Great gray owl",
+            "scientific_name": "Strix nebulosa",
+            "model_label": "great grey owl, great gray owl, Strix nebulosa",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Snowy owl",
+            "scientific_name": "Bubo scandiacus",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Barn owl",
+            "scientific_name": "Tyto alba",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Emperor penguin",
+            "scientific_name": "Aptenodytes forsteri",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "King penguin",
+            "scientific_name": "Aptenodytes patagonicus",
+            "model_label": "king penguin, Aptenodytes patagonica",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "African penguin",
+            "scientific_name": "Spheniscus demersus",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Mute swan",
+            "scientific_name": "Cygnus olor",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Black swan",
+            "scientific_name": "Cygnus atratus",
+            "model_label": "black swan, Cygnus atratus",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Mallard",
+            "scientific_name": "Anas platyrhynchos",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Canada goose",
+            "scientific_name": "Branta canadensis",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Greater flamingo",
+            "scientific_name": "Phoenicopterus roseus",
+            "model_label": "flamingo",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Scarlet macaw",
+            "scientific_name": "Ara macao",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Blue-and-yellow macaw",
+            "scientific_name": "Ara ararauna",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Sulphur-crested cockatoo",
+            "scientific_name": "Cacatua galerita",
+            "model_label": "sulphur-crested cockatoo, Kakatoe galerita, Cacatua galerita",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Atlantic puffin",
+            "scientific_name": "Fratercula arctica",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Ruby-throated hummingbird",
+            "scientific_name": "Archilochus colubris",
+            "model_label": "hummingbird",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Great blue heron",
+            "scientific_name": "Ardea herodias",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Ostrich",
+            "scientific_name": "Struthio camelus",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Emu",
+            "scientific_name": "Dromaius novaehollandiae",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Peacock",
+            "scientific_name": "Pavo cristatus",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Wild turkey",
+            "scientific_name": "Meleagris gallopavo",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Common raven",
+            "scientific_name": "Corvus corax",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Monarch butterfly",
+            "scientific_name": "Danaus plexippus",
+            "model_label": "monarch, monarch butterfly, milkweed butterfly, Danaus plexippus",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Cabbage white butterfly",
+            "scientific_name": "Pieris rapae",
+            "model_label": "cabbage butterfly",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Blue morpho butterfly",
+            "scientific_name": "Morpho menelaus",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Seven-spot ladybug",
+            "scientific_name": "Coccinella septempunctata",
+            "model_label": "ladybug, ladybeetle, lady beetle, ladybird, ladybird beetle",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Green darner dragonfly",
+            "scientific_name": "Anax junius",
+            "model_label": "dragonfly, darning needle, devil's darning needle, sewing needle, snake feeder, snake doctor, mosquito hawk, skeeter hawk",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Western honey bee",
+            "scientific_name": "Apis mellifera",
+            "model_label": "bee",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Leafcutter ant",
+            "scientific_name": "Atta cephalotes",
+            "model_label": "ant, emmet, pismire",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Praying mantis",
+            "scientific_name": "Mantis religiosa",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "European stag beetle",
+            "scientific_name": "Lucanus cervus",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Sacred dung beetle",
+            "scientific_name": "Scarabaeus sacer",
+            "model_label": "dung beetle",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Goliath beetle",
+            "scientific_name": "Goliathus goliatus",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Southern black widow",
+            "scientific_name": "Latrodectus mactans",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Barn spider",
+            "scientific_name": "Araneus cavaticus",
+            "model_label": "barn spider, Araneus cavaticus",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Golden silk orb-weaver",
+            "scientific_name": "Trichonephila clavipes",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Carolina wolf spider",
+            "scientific_name": "Hogna carolinensis",
+            "model_label": "wolf spider, hunting spider",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Emperor scorpion",
+            "scientific_name": "Pandinus imperator",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Giant Pacific octopus",
+            "scientific_name": "Enteroctopus dofleini",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Common octopus",
+            "scientific_name": "Octopus vulgaris",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Moon jellyfish",
+            "scientific_name": "Aurelia aurita",
+            "model_label": "jellyfish",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Common starfish",
+            "scientific_name": "Asterias rubens",
+            "model_label": "starfish, sea star",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "American lobster",
+            "scientific_name": "Homarus americanus",
+            "model_label": "American lobster, Northern lobster, Maine lobster, Homarus americanus",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Dungeness crab",
+            "scientific_name": "Metacarcinus magister",
+            "model_label": "Dungeness crab, Cancer magister",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Fiddler crab",
+            "scientific_name": "Uca pugnax",
+            "model_label": "fiddler crab",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "European hermit crab",
+            "scientific_name": "Pagurus bernhardus",
+            "model_label": "hermit crab",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Blue crab",
+            "scientific_name": "Callinectes sapidus",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Caribbean spiny lobster",
+            "scientific_name": "Panulirus argus",
+            "model_label": "spiny lobster, langouste, rock lobster, crawfish, crayfish, sea crawfish",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Great white shark",
+            "scientific_name": "Carcharodon carcharias",
+            "model_label": "great white shark, white shark, man-eater, man-eating shark, Carcharodon carcharias",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Whale shark",
+            "scientific_name": "Rhincodon typus",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Tiger shark",
+            "scientific_name": "Galeocerdo cuvier",
+            "model_label": "tiger shark, Galeocerdo cuvieri",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Great hammerhead shark",
+            "scientific_name": "Sphyrna mokarran",
+            "model_label": "hammerhead, hammerhead shark",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Oceanic manta ray",
+            "scientific_name": "Mobula birostris",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Common stingray",
+            "scientific_name": "Dasyatis pastinaca",
+            "model_label": "stingray",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Atlantic torpedo ray",
+            "scientific_name": "Tetronarce nobiliana",
+            "model_label": "electric ray, crampfish, numbfish, torpedo",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Atlantic salmon",
+            "scientific_name": "Salmo salar",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Ocellaris clownfish",
+            "scientific_name": "Amphiprion ocellaris",
+            "model_label": "anemone fish",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Goldfish",
+            "scientific_name": "Carassius auratus",
+            "model_label": "goldfish, Carassius auratus",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Lined seahorse",
+            "scientific_name": "Hippocampus erectus",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Atlantic bluefin tuna",
+            "scientific_name": "Thunnus thynnus",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Green sea turtle",
+            "scientific_name": "Chelonia mydas",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Leatherback sea turtle",
+            "scientific_name": "Dermochelys coriacea",
+            "model_label": "leatherback turtle, leatherback, leathery turtle, Dermochelys coriacea",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Loggerhead sea turtle",
+            "scientific_name": "Caretta caretta",
+            "model_label": "loggerhead, loggerhead turtle, Caretta caretta",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Eastern box turtle",
+            "scientific_name": "Terrapene carolina",
+            "model_label": "box turtle, box tortoise",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "American alligator",
+            "scientific_name": "Alligator mississippiensis",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Komodo dragon",
+            "scientific_name": "Varanus komodoensis",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Green iguana",
+            "scientific_name": "Iguana iguana",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Veiled chameleon",
+            "scientific_name": "Chamaeleo calyptratus",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Ball python",
+            "scientific_name": "Python regius",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "King cobra",
+            "scientific_name": "Ophiophagus hannah",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Green anaconda",
+            "scientific_name": "Eunectes murinus",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Eastern diamondback rattlesnake",
+            "scientific_name": "Crotalus adamanteus",
+            "model_label": "diamondback, diamondback rattlesnake, Crotalus adamanteus",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Dyeing poison dart frog",
+            "scientific_name": "Dendrobates tinctorius",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "American bullfrog",
+            "scientific_name": "Lithobates catesbeianus",
+            "model_label": "bullfrog, Rana catesbeiana",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Red-eyed tree frog",
+            "scientific_name": "Agalychnis callidryas",
+            "model_label": "tree frog, tree-frog",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Axolotl",
+            "scientific_name": "Ambystoma mexicanum",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Fire salamander",
+            "scientific_name": "Salamandra salamandra",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Common toad",
+            "scientific_name": "Bufo bufo",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "African clawed frog",
+            "scientific_name": "Xenopus laevis",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Sea cucumber",
+            "scientific_name": "Apostichopus japonicus",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Peacock mantis shrimp",
+            "scientific_name": "Odontodactylus scyllarus",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Chambered nautilus",
+            "scientific_name": "Nautilus pompilius",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Giant clam",
+            "scientific_name": "Tridacna gigas",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Garden snail",
+            "scientific_name": "Cornu aspersum",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "European earthworm",
+            "scientific_name": "Lumbricus terrestris",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Mexican red-knee tarantula",
+            "scientific_name": "Brachypelma hamorii",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Indian stick insect",
+            "scientific_name": "Carausius morosus",
+            "model_label": "walking stick, walkingstick, stick insect",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "Field cricket",
+            "scientific_name": "Gryllus campestris",
+            "model_label": "cricket",
+            "supported_by_current_model": true
+        },
+        {
+            "name": "American grasshopper",
+            "scientific_name": "Schistocerca americana",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Common eastern firefly",
+            "scientific_name": "Photinus pyralis",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Luna moth",
+            "scientific_name": "Actias luna",
+            "model_label": null,
+            "supported_by_current_model": false
+        },
+        {
+            "name": "Polyphemus moth",
+            "scientific_name": "Antheraea polyphemus",
+            "model_label": null,
+            "supported_by_current_model": false
+        }
+    ]
+}

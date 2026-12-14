@@ -1,0 +1,13 @@
+{
+    "source": "Curated animal collection",
+    "target_total": 151,
+    "model": "google/vit-base-patch16-224",
+    "categories": [
+        {
+            "name": "Narwhal",
+            "scientific_name": "Monodon monoceros",
+            "model_label": null,
+            "supported_by_current_model": false
+        }
+    ]
+}
